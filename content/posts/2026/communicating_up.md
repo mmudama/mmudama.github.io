@@ -1,6 +1,6 @@
 +++ 
-draft = true
-date = 2026-11-27T15:00:34-06:00
+draft = false
+date = 2026-11-28T15:00:34-06:00
 title = "Put yourself in their shoes"
 description = "My mentor had just come out of a two day strategic planning session with her board. The CEO was asking for votes, but he left empty handed."
 slug = ""
