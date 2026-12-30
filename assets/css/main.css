@@ -64,10 +64,6 @@ h3 { font-size: 1.25rem; }
 .more { margin-top: 2rem; }
 .pager { display: flex; gap: 2rem; font-size: .9rem; }
 
-.about { display: grid; grid-template-columns: minmax(0, 21.5rem) minmax(0, 1fr); gap: 4rem; align-items: start; }
-.about .prose { font-size: 1.3rem; }
-.about .prose p:first-child { margin-top: 0; }
-
 .prose { font-size: 1.2rem; }
 blockquote { margin: 1.5rem 0; padding: 0 0 0 1.25rem; border-left: 4px solid var(--link); color: var(--muted); }
 abbr[title] { text-decoration: underline dotted; cursor: help; }
@@ -90,7 +86,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; }
 
 @media (max-width: 52rem) {
-  .hero-grid, .about { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
   .portrait { max-width: 17rem; margin: 0 auto; }
   .cards { grid-template-columns: minmax(0, 1fr); }
   .card:first-child h3 { font-size: 1.5rem; }

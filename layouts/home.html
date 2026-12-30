@@ -4,14 +4,10 @@
     <div>
       {{- $words := split site.Params.info " " }}
       <h1>{{ delimit (first (sub (len $words) 1) $words) " " }} <em>{{ index (last 1 $words) 0 }}</em></h1>
-      {{- with site.GetPage "/about" }}
       <div class="intro">
-        {{ .Summary }}
-        {{- if .Truncated }}
-        <p><a href="{{ .RelPermalink }}">Continue reading →</a></p>
-        {{- end }}
+        {{ .Content }}
       </div>
-      {{- end }}    </div>
+    </div>
     {{ partial "portrait.html" . }}
   </div>
 </section>
@@ -19,6 +15,6 @@
 <section class="wrap page">
   <h2 class="section-title">Latest writing</h2>
   {{ partial "post-list.html" (first 5 (where site.RegularPages "Section" "posts")) }}
-  <p class="more"><a href="{{ "posts/" | relURL }}">All posts →</a></p>
+  <p class="more"><a href="{{ "posts/" | relURL }}">All articles →</a></p>
 </section>
 {{ end }}

@@ -33,13 +33,9 @@ style = "github-dark"
 
 # Menu links
 [[menu.main]]
-  name = "Blog"
+  name = "Articles"
   weight = 1
   pageRef = "/posts"
-[[menu.main]]
-  name = "About"
-  weight = 2
-  pageRef = "/about"
 [[menu.main]]
   name = "Contact"
   weight = 3

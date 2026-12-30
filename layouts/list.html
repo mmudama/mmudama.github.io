@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ $title := .Title }}
-{{ if eq .Path "/posts" }}{{ $title = "Blog" }}{{ end }}
+{{ if eq .Path "/posts" }}{{ $title = "Articles" }}{{ end }}
 {{ partial "title-band.html" (dict "title" $title) }}
 <div class="wrap page">
   {{ .Content }}
